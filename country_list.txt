@@ -1,0 +1,6 @@
+1/China/Chinese/
+2/Japan/Japanese/
+3/South Korea/South Korean/
+4/Thailand/Thai/
+5/UK/UK/
+6/US/US/
